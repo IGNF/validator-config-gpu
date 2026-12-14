@@ -4,6 +4,11 @@
     "name": "GPU_MEC_2025",
     "title": "GPU_MEC_2025",
     "description": "Modèle GPU MEC v2025",
+    "defaultOptions": {
+        "complexity-tolerance": "[[-1, 500, 500, 0.1, 50000], [200000, 1000, 1000, 10, 50000]]",
+        "encoding": "UTF-8",
+        "string-all": "LATIN1"
+    },
     "files": [
         {
             "type": "directory",

@@ -58,6 +58,10 @@ Le CNIG publie également des schémas de référence sur GitHub :
 
 ---
 
+## Options de validation par défaut
+
+Chaque modèle déclare dans la propriété `defaultOptions` de son `files.json` les seuils de complexité des géométries (`complexity-tolerance`, mêmes valeurs que gpu-site : `[[-1, 500, 500, 0.1, 50000], [200000, 1000, 1000, 10, 50000]]`). Le validateur ([validator-cli](https://github.com/IGNF/validator) ≥ 4.7.5) les applique quand l'option n'est pas donnée en ligne de commande, qui reste prioritaire : gpu-site, qui passe déjà ses propres valeurs, n'est pas modifié. Ils déclarent aussi l'encodage `UTF-8` (`encoding`), la correction des chaînes (`string-all` `LATIN1`) et le plugin `CNIG` (`plugins`, sauf `GPU_MEC_2025`, sans plugin comme dans gpu-site), pris en compte par une version du validateur qui lit cette option, `--plugins` en ligne de commande le remplaçant. Un validateur plus ancien ignore `defaultOptions`.
+
 ## Organisation du dépôt
 
 ```
