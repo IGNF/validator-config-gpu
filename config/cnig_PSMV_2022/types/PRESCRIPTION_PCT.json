@@ -184,7 +184,7 @@
                 "message": "TXT est obligatoire lorsque TYPEPSC vaut '39'"
             },
             {
-                "sql": "ANGLE IS NULL OR (ANGLE >= 0 AND ANGLE <= 359)",
+                "sql": "ANGLE IS NULL OR (CAST(ANGLE AS INTEGER) >= 0 AND CAST(ANGLE AS INTEGER) <= 359)",
                 "message": "ANGLE doit être compris entre 0 et 359"
             },
             {
